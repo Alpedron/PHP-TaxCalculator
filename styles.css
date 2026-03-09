@@ -1,0 +1,142 @@
+:root {
+  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #463626;
+  background-color: #f9f6f4;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 60px 20px;
+  background-color: #f9f6f4;
+}
+
+.page-wrapper {
+  max-width: 700px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.container {
+  width: 100%;
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  font-size: 2.8rem;
+  line-height: 1.1;
+  color: #463626;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  color: #463626;
+  margin-bottom: 1rem;
+}
+
+p {
+  color: #463626;
+  margin-bottom: 0.75rem;
+}
+
+.tax-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  width: 100%;
+}
+
+label {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #463626;
+}
+
+.tax-form input[type="text"],
+.tax-form input[type="number"] {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #d6c7b8;
+  border-radius: 8px;
+  background-color: #faf7f3;
+  color: #463626;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.tax-form input[type="text"]:focus,
+.tax-form input[type="number"]:focus {
+  box-shadow: 0 0 0 3px rgba(70, 54, 38, 0.18);
+  outline: none;
+}
+
+.tax-form input[type="submit"] {
+  align-self: center;
+  margin-top: 0.5rem;
+  border-radius: 10px;
+  border: 1px solid #d6c7b8;
+  padding: 0.75rem 1.4rem;
+  font-size: 1rem;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #e8d8c8;
+  color: #463626;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.tax-form input[type="submit"]:hover {
+  background-color: #dbc6b1;
+}
+
+.tax-form input[type="submit"]:focus-visible,
+.tax-form input[type="text"]:focus-visible,
+.tax-form input[type="number"]:focus-visible {
+  outline: 3px solid rgba(70, 54, 38, 0.2);
+  outline-offset: 2px;
+}
+
+.error {
+  color: #b33939;
+  font-weight: 500;
+  margin-top: 0.5rem;
+}
+
+.results {
+  margin-top: 1.5rem;
+  padding: 1.25rem;
+  border-radius: 12px;
+  background-color: #faf7f3;
+  border: 1px solid #e3d7cc;
+}
+
+.results p {
+  margin: 0.45rem 0;
+}
